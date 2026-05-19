@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CareerMap India — 265 Career Roadmaps</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="logo">CareerMap<span style="color:var(--accent3)">.</span>in</div>
+    <div class="nav-stats">
+      <div class="nav-stat"><span>265</span> Careers</div>
+      <div class="nav-stat"><span>18</span> Fields</div>
+      <div class="nav-stat"><span>AI</span> Roadmaps</div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-tag">India's Most Complete Career Guide</div>
+    <h1>Find Your <em>Career Path</em><br/>in India</h1>
+    <p>Browse 265 careers across 18 fields. Click any career to get an AI-generated, step-by-step roadmap tailored to India's job market.</p>
+    <div class="search-wrap">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="text" placeholder="Search careers — try 'data scientist', 'IAS', 'chef'…"/>
+    </div>
+  </section>
+
+  <!-- CATEGORY PILLS -->
+  <div class="cat-scroll" id="catPills"></div>
+
+  <!-- MAIN -->
+  <main>
+    <div class="results-bar">
+      <div class="results-count" id="resultsCount">Showing <strong>265</strong> careers</div>
+    </div>
+    <div class="careers-grid" id="careersGrid"></div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    Built with AI · CareerMap India &copy; 2025 · <a href="#">Explore all fields →</a>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <div class="modal-top">
+        <div class="modal-header-row">
+          <div class="modal-title-wrap">
+            <div class="modal-cat-badge" id="modalCat">Category</div>
+            <div class="modal-title" id="modalTitle">Career Name</div>
+          </div>
+          <button class="modal-close" id="modalCloseBtn">✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div id="roadmapContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/careers.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
