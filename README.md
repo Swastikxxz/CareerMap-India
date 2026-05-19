@@ -19,20 +19,24 @@ careermap-india/
 ## Features
 
 - Browse 265 careers with category filter pills and live search
-- Click any career card to fetch an AI-generated 6-step roadmap via the Anthropic API
+- Click any career card to fetch an AI-generated 6-step roadmap via the Groq API
 - Fully responsive dark-theme UI
 
-## Running Locally
+CareerMap India — Tech Stack
+Frontend
 
-Just open `index.html` in a browser — no build step required.
+HTML5 — structure
+CSS3 — custom dark theme, CSS variables, animations
+Vanilla JavaScript — search, filtering, modal, API calls
+Google Fonts — Syne + DM Sans
 
-> **Note:** The roadmap feature calls `https://api.anthropic.com/v1/messages` directly from the browser. This requires the API key to be injected server-side (e.g. via a proxy) or the project to run inside an environment that handles authentication (such as Claude Artifacts).
+Backend
 
-## Customisation
+Node.js — runtime
+Express.js — local development server
+node-fetch — making API calls from server
 
-| What to change | Where |
-|---|---|
-| Add / remove careers | `data/careers.js` → `CAREERS` array |
-| Change category colours | `data/careers.js` → `CAT_COLORS` object |
-| Adjust roadmap prompt | `js/app.js` → `fetchRoadmap()` system prompt |
-| Tweak visual styles | `css/styles.css` → `:root` CSS variables |
+AI
+
+Groq API — free AI inference
+LLaMA 3.3 70B — the actual AI model generating roadmaps
