@@ -1,6 +1,6 @@
 # CareerMap India
 
-A client-side web app listing **265 careers across 18 fields** with AI-generated step-by-step roadmaps powered by the Anthropic API.
+A client-side web app listing **265 careers across 18 fields** with AI-generated step-by-step roadmaps powered by the Groq API.
 
 ## Project Structure
 
